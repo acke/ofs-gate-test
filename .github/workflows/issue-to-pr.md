@@ -64,6 +64,10 @@ Route work to the right stage.
 
 ## Next step
 
-Do not do the work of the stages yourself. Gather what the first stage needs, then start workflow `issue-to-pr-start` once. If the trigger needs no work, do not start it.
+Do not do the work of the stages yourself. Gather what the first stage needs, then start it. If the trigger needs no work, do not start anything.
+
+When this is done, start workflow `issue-to-pr-start` once, with `next` set to the first option that applies:
+
+- `plan`
 
 The next run sees nothing from this one except `context`. Put everything it needs there, including issue or pull request numbers and any approval answers you were given.

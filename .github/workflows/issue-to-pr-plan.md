@@ -81,7 +81,9 @@ ${{ github.event.inputs.context }}
 
 ## Next step
 
-A person must approve before anything continues. When the stage is done, start workflow `issue-to-pr-plan-gate` once, with `next` set to the first option that applies:
+A person must approve before anything continues.
+
+When this is done, start workflow `issue-to-pr-plan-gate` once, with `next` set to the first option that applies:
 
 - If this holds: The issue is clear enough to build. `build`
 - If this holds: The issue needs no code change. `end`

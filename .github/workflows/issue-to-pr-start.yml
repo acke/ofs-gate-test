@@ -8,7 +8,7 @@ jobs:
       - env:
           CONTEXT: ${{ inputs.context }}
           GH_TOKEN: ${{ github.token }}
-          WORKFLOW: issue-to-pr-plan.lock.yml
+          WORKFLOW: issue-to-pr-${{ inputs.next }}.lock.yml
         name: Start the first stage
         run: gh workflow run "$WORKFLOW" --repo "$GITHUB_REPOSITORY" --ref "$GITHUB_REF_NAME" -f context="$CONTEXT"
 name: 'Issue to PR: start'
@@ -19,4 +19,10 @@ name: 'Issue to PR: start'
         description: What the previous stage hands over
         required: true
         type: string
+      next:
+        description: Stage to start next
+        options:
+          - plan
+        required: true
+        type: choice
 permissions: {}

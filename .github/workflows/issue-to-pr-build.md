@@ -84,6 +84,6 @@ ${{ github.event.inputs.context }}
 
 ## Next step
 
-When the stage is done, take the first option that applies:
+When this is done, take the first option that applies:
 
 - Finish. Do not start a workflow.

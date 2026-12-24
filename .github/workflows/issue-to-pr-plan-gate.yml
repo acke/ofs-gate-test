@@ -75,7 +75,7 @@ name: 'Issue to PR: approve plan'
         required: true
         type: string
       next:
-        description: Stage to start after approval
+        description: Stage to start next
         options:
           - build
           - end
